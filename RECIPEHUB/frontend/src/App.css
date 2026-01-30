@@ -1,0 +1,72 @@
+.App {
+  text-align: center;
+}
+.page-wrapper {
+  margin: 0 !important;
+  padding: 0 !important;
+  width: 100%;
+}
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+.recipes-page {
+    background: #fff7e8;        /* Same background as home */
+    min-height: 100vh;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+  
+}
+body {
+  background: #fafafa;
+}
+
+.card:hover {
+  transform: scale(1.02);
+  transition: 0.3s;
+}
+/* Global background for all pages */
+body {
+  background-color: #fff2d9 !important;   /* same as Recipes */
+}
+
+/* Also for React root container */
+#root {
+  background-color: #fff2d9 !important;
+  min-height: 100vh;
+}
+body {
+  background-color: #FFF5E6; /* exact beige color from your image */
+  margin: 0;
+  padding: 0;
+}

@@ -1,0 +1,61 @@
+/* Full background */
+.recipes-page {
+    background: #fff7e8;     /* SAME as Home */
+    min-height: 100vh;
+    padding: 30px 0;
+}
+
+/* Title */
+.recipes-title {
+    color: #333;
+    font-size: 32px;
+}
+
+/* Search bar */
+.search-bar {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 25px;
+}
+
+.search-input {
+    width: 50%;
+    padding: 10px 15px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    margin-right: 10px;
+}
+
+/* Recipes Grid - FULL WIDTH, NO CONTAINER */
+.recipes-grid {
+    display: grid;
+    gap: 25px;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    padding: 0 40px;
+}
+.search-bar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 25px;
+  width: 100%;
+  position: relative;
+}
+
+/* Search input size */
+.search-input {
+  width: 50%;
+}
+
+/* Filter dropdown pinned to right */
+.filter-dropdown {
+  position: absolute;
+  right: 41px;
+  padding: 10px 14px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  background: white;
+  cursor: pointer;
+}

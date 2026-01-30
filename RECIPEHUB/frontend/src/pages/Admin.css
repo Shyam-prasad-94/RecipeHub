@@ -1,0 +1,12 @@
+/* Background style only for Admin login page */
+.admin-bg {
+  background-color: #fff2d9;  /* SAME COLOR AS Recipes page */
+  min-height: 100vh;
+  padding-top: 40px;
+}
+html, body, #root {
+  background-color: #FFF5E6 !important;
+  min-height: 100%;
+  margin: 0;
+  padding: 0;
+}
